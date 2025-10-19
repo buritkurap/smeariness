@@ -1,0 +1,25 @@
+{
+    "name": "Deborah Meyer",
+    "age": 18,
+    "address": {
+        "street": "Mitchell Route",
+        "city": "Jessicastad",
+        "state": "Louisiana",
+        "zip": "24747"
+    },
+    "contact": {
+        "phone": "001-711-732-1266x269",
+        "servicePhone": "800237043"
+    },
+    "birthday": "2007-24-07",
+    "ip": "188.82.228.184",
+    "foo": "bar",
+    "profile": {
+        "about": "Short seat including short tend stock play. How nature pick similar media quite generation.\nCertain oil card live certain. Wrong trip plan fact history method this. Road subject tell particular.",
+        "bio": "Toward culture billion often black along building. All letter type ability star. May before born south vote decision tough."
+    },
+    "currency": [
+        "KYD",
+        "Cayman Islands dollar"
+    ]
+}

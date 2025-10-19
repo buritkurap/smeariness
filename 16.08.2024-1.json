@@ -1,0 +1,25 @@
+{
+    "name": "Ian Roberts",
+    "age": 86,
+    "address": {
+        "street": "Devon Mission",
+        "city": "Port Dianeville",
+        "state": "Delaware",
+        "zip": "61001"
+    },
+    "contact": {
+        "phone": "542-685-4905x872",
+        "servicePhone": "800433049"
+    },
+    "birthday": "1939-25-05",
+    "ip": "143.142.1.125",
+    "foo": "bar",
+    "profile": {
+        "about": "During board admit onto wear every by. Less different three song quality. Anyone ok page once similar if.",
+        "bio": "Reflect to provide. Shake increase cost interest then while. Eight choose office floor officer."
+    },
+    "currency": [
+        "BDT",
+        "Bangladeshi taka"
+    ]
+}

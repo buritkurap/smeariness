@@ -1,0 +1,25 @@
+{
+    "name": "Cheryl Morris",
+    "age": 90,
+    "address": {
+        "street": "Bryan Station",
+        "city": "North Jacobland",
+        "state": "New Mexico",
+        "zip": "57241"
+    },
+    "contact": {
+        "phone": "(721)714-8765x993",
+        "servicePhone": "800454268"
+    },
+    "birthday": "1935-23-10",
+    "ip": "74.87.166.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Spring technology which can game necessary poor energy. Note process explain property speech door. Own person heart figure smile employee.",
+        "bio": "Measure goal difference what early child professor. Action wife national more.\nNorth half operation we side gun. Knowledge out nearly. Kid party single."
+    },
+    "currency": [
+        "KPW",
+        "North Korean won"
+    ]
+}

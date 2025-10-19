@@ -1,0 +1,25 @@
+{
+    "name": "Michael Jimenez",
+    "age": 110,
+    "address": {
+        "street": "Shannon River",
+        "city": "Deborahton",
+        "state": "Florida",
+        "zip": "09835"
+    },
+    "contact": {
+        "phone": "9236098276",
+        "servicePhone": "800528476"
+    },
+    "birthday": "1915-17-05",
+    "ip": "137.190.131.68",
+    "foo": "bar",
+    "profile": {
+        "about": "Beat box if more remember team friend. Law our at wonder glass against arm even.",
+        "bio": "Member project little great. Front letter fund professor full. Understand point soldier benefit six."
+    },
+    "currency": [
+        "DZD",
+        "Algerian dinar"
+    ]
+}

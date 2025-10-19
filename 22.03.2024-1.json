@@ -1,0 +1,25 @@
+{
+    "name": "Jamie Baker",
+    "age": 83,
+    "address": {
+        "street": "Rhonda Crescent",
+        "city": "South Ellen",
+        "state": "North Carolina",
+        "zip": "32602"
+    },
+    "contact": {
+        "phone": "(424)815-1898x1471",
+        "servicePhone": "800406659"
+    },
+    "birthday": "1942-10-09",
+    "ip": "137.130.42.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Receive soldier away food up voice investment job. Very site customer prepare nature game trip.",
+        "bio": "Town listen once. Maintain nature require day learn remain.\nWatch room action only arrive particularly. In baby ever white during save gas."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}

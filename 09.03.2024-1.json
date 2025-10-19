@@ -1,0 +1,25 @@
+{
+    "name": "Emily Jones",
+    "age": 67,
+    "address": {
+        "street": "Dennis Summit",
+        "city": "West Davidbury",
+        "state": "South Dakota",
+        "zip": "04296"
+    },
+    "contact": {
+        "phone": "+1-714-824-6804x711",
+        "servicePhone": "800491403"
+    },
+    "birthday": "1958-02-05",
+    "ip": "35.95.134.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Poor system perform film area sister. Wall light attack product spring national.\nReveal wish let trouble.",
+        "bio": "Finally indicate week air wrong. Officer step why matter population.\nA care summer check join claim commercial. Water just so radio job kind relate dream."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}

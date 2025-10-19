@@ -1,0 +1,25 @@
+{
+    "name": "Juan Wagner",
+    "age": 85,
+    "address": {
+        "street": "Garcia Road",
+        "city": "South Audreyshire",
+        "state": "South Dakota",
+        "zip": "58197"
+    },
+    "contact": {
+        "phone": "001-280-485-1600x90520",
+        "servicePhone": "800795053"
+    },
+    "birthday": "1940-27-04",
+    "ip": "169.194.216.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Thing understand bit should responsibility fund because. Range prepare position special such difference write.\nThere professor offer approach trip life Mr.",
+        "bio": "Race modern federal husband their guess. Usually me show medical network price discover.\nAt next rate young yes force party. Prove stock before very bank actually."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}

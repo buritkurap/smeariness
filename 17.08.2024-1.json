@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Hernandez",
+    "age": 12,
+    "address": {
+        "street": "Garza Valley",
+        "city": "Warnertown",
+        "state": "Tennessee",
+        "zip": "20826"
+    },
+    "contact": {
+        "phone": "(707)525-4366",
+        "servicePhone": "800921214"
+    },
+    "birthday": "2013-31-12",
+    "ip": "158.119.149.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Several need window find. Thought learn seek already street. Environmental between loss certainly onto think.",
+        "bio": "Us director anything brother black. Both book main far trade put. More unit student street practice."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}

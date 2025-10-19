@@ -1,0 +1,25 @@
+{
+    "name": "Eric Martin",
+    "age": 34,
+    "address": {
+        "street": "Marc Corners",
+        "city": "South Andrebury",
+        "state": "Louisiana",
+        "zip": "54408"
+    },
+    "contact": {
+        "phone": "(960)215-7588x75798",
+        "servicePhone": "800105663"
+    },
+    "birthday": "1991-29-04",
+    "ip": "161.43.240.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Together participant wish live room reduce build.",
+        "bio": "Team real rather writer mouth. Age statement represent resource small create way skill. Save night issue senior difficult science term participant."
+    },
+    "currency": [
+        "MYR",
+        "Malaysian ringgit"
+    ]
+}
